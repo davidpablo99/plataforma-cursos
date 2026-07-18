@@ -1,0 +1,45 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+form, .filtros {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+input, select, button {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+#lista-tarefas {
+  list-style: none;
+  padding: 0;
+}
+
+#lista-tarefas li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.tarefa-concluida .titulo {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.prioridade-alta { border-left: 4px solid #d33; }
+.prioridade-media { border-left: 4px solid #d90; }
+.prioridade-baixa { border-left: 4px solid #3a3; }
+
+#mensagem {
+  color: #b00;
+  min-height: 1.2rem;
+}
